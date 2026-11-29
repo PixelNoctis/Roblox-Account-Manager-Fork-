@@ -13,8 +13,7 @@ A Windows program for keeping all your Roblox accounts in one place and running 
 - **Main account**: pick the account you play and keep it at the top of the list. It is never slowed down or limited.
 - **Performance Mode**: makes all your other accounts use as little CPU, memory and graphics power as possible while they run in the background.
 - **Better Main Account Priority**: gives your main account first call on your PC's resources, so it runs smoothly while the others idle.
-- **Anti-AFK**: keeps your other accounts from being kicked for idling.
-- **Handy extras**: drag to reorder accounts, close every window except the main account in one click, and have window positions remembered.
+- **Anti AFK**: keeps your other accounts from being kicked for idling.
 - **Updates itself**: checks for a new version every time it starts.
 
 ## System requirements
