@@ -12,7 +12,7 @@ A Windows program for keeping many Roblox accounts in one place and running seve
 ## Install
 
 1. Download `RamAccountManager.exe` from the latest release.
-2. Put it somewhere of its own, or let it do that: on first start it offers to create a `Roblox Account Manager` folder and move itself and its data files in. Nothing is deleted by the move; the old copies go to `Backup\before-move`.
+2. Run it. If it is not in a folder of its own, it creates a `Roblox Account Manager` folder next to itself, moves itself and its data files in, restarts from there and tells you where it went. The old exe is removed afterwards, and the old copies of your data are kept in `Backup\before-move`.
 3. To keep accounts from the original program, copy `AccountData.json`, `RAMSettings.ini` and `RecentGames.json` next to the exe before the first start.
 4. A short setup window appears on a fresh install. Every option in it starts off, and skipping it leaves everything off.
 
